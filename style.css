@@ -1,0 +1,16 @@
+body {
+    font-family: Calibri, sans-serif;
+    background-color: #f0f0f0;
+    color: #0786cf;
+    margin: 20px;
+}
+
+h1 {
+    color: #000cb3;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+}
+
+p {
+    line-height: 1.6;
+}
